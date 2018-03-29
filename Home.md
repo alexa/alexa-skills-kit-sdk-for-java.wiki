@@ -1,11 +1,33 @@
-Alexa SDK team is proud to present the new **Alexa Java SDK** -- the open-source Alexa Skill Development Kit built by developers for developers.
+The ASK SDK for Java makes it easier for you to build highly engaging skills, by allowing you to spend more time on implementing features and less on writing boiler-plate code.
 
-Creating an Alexa skill using the Alexa Skills Kit, Java and AWS Lambda has become one of the most popular ways we see skills created today. The concurrent, class-based, object-oriented feature of Java is well-suited for an Alexa skill and Java is one of the most popular programming languages in use. Plus, AWS Lambda is free for the first one million calls per month, which is sufficient for most Alexa skill developers. When you use AWS Lambda you do not need to manage any SSL certificates, because the Alexa Skills Kit is a trusted trigger.
+To help you get started more with the SDK we have included several samples, references, and guides. We've collected links to all of them here to make them easy to find, as well as a description for what each document covers.
 
-Setting up an Alexa skill using AWS Lambda, Java and the Alexa Skills Kit has been a simple process. However, the actual amount of code you have to write has not. Alexa SDK team has now built an Alexa Skills Kit SDK specifically for Java that will help you avoid common hang-ups and focus on your skill's logic instead of boilerplate code.
+## Guides
+### [Setting Up The ASK SDK](https://github.com/alexa/alexa-skills-kit-sdk-for-java/wiki/Setting-Up-The-ASK-SDK)
+This guide will show you how to include the SDK as a dependency in your Maven project.
 
-## Quick Navigation
+### [Developing Your First Skill](https://github.com/alexa/alexa-skills-kit-sdk-for-java/wiki/Developing-Your-First-Skill)
+Walks you through step-by-step instructions for building the Hello World sample.
 
-|[[Setup Guide]]|[[Getting Started: Writing a Hello World Skill]]|[[Technical Documentation]]|[[Sample Apps]]|
-|:-------------:|:--------------:|:-------------------------:|:-------------:|
-|Guide on how to install and use Java SDK as a dev-dependency|A step-by-step guide on creating a HelloWorld skill using Alexa Java SDK|Detailed technical documentation for the Java SDK|Links to sample apps that take advantage of Java SDK|
+## Samples
+### [Hello World](https://github.com/alexa/alexa-skills-kit-sdk-for-java/tree/2.0.x/samples/helloworld)
+  This code sample will allow you to hear a response from Alexa when you trigger it. It is a minimal sample to get you familiarized with the Alexa Skills Kit and AWS Lambda.
+
+### [Color Picker](https://github.com/alexa/alexa-skills-kit-sdk-for-java/tree/2.0.x/samples/colorpicker)
+  This is a step-up in functionality from Hello World. It allows you to capture input from your user and demonstrates the use of Slots.
+
+## Technical Documentation
+### [Request Processing](https://github.com/alexa/alexa-skills-kit-sdk-for-java/wiki/Request-Processing)
+  Covers how you can build request handlers to handle incoming requests, exception handlers to handle errors in your skill, and use request and response interceptors to perform tasks before or after handler execution.
+
+### [Skill Attributes](https://github.com/alexa/alexa-skills-kit-sdk-for-java/wiki/Skill-Attributes)
+  Covers how skill attributes can be used on three different scopes (request, session and persistent), to store and retrieve skill data.
+
+### [Alexa Service Clients](https://github.com/alexa/alexa-skills-kit-sdk-for-java/wiki/Alexa-Service-Clients)
+  Covers how service clients can be used by your skill to access Alexa APIs.
+
+### [Response Building](https://github.com/alexa/alexa-skills-kit-sdk-for-java/wiki/Response-Building)
+  Covers how the Response Builder can be used to easily compose multiple elements, like text, cards and audio, into a single response.
+
+## Got Feedback?
+Request and vote for Alexa features [here](https://alexa.uservoice.com/forums/906892-alexa-skills-developer-voice-and-vote)!

@@ -1,10 +1,14 @@
-[[Home]]
+## [Home](https://github.com/alexa/alexa-skills-kit-sdk-for-java/wiki/Home)
+**Guides**
+* [Setting Up The ASK SDK](https://github.com/alexa/alexa-skills-kit-sdk-for-java/wiki/Setting-Up-The-ASK-SDK)  
+* [Developing Your First Skill](https://github.com/alexa/alexa-skills-kit-sdk-for-java/wiki/Developing-Your-First-Skill)
 
-[[Setup Guide]]
+**Samples**
+* [Hello World](https://github.com/alexa/alexa-skills-kit-sdk-for-java/tree/2.0.x/samples/helloworld)
+* [Color Picker](https://github.com/alexa/alexa-skills-kit-sdk-for-java/tree/2.0.x/samples/colorpicker)
 
-[[Getting Started: Writing a Hello World Skill]]
-
-[[Technical Documentation]]
-
-[[Sample Apps]]
-
+**Technical Documentation**
+* [Request Processing](https://github.com/alexa/alexa-skills-kit-sdk-for-java/wiki/Request-Processing)
+* [Skill Attributes](https://github.com/alexa/alexa-skills-kit-sdk-for-java/wiki/Skill-Attributes)
+* [Alexa Service Clients](https://github.com/alexa/alexa-skills-kit-sdk-for-java/wiki/Alexa-Service-Clients)
+* [Response Building](https://github.com/alexa/alexa-skills-kit-sdk-for-java/wiki/Response-Building)
