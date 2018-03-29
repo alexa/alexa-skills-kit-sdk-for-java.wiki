@@ -7,6 +7,9 @@
 * [Hello World](https://github.com/alexa/alexa-skills-kit-sdk-for-java/tree/2.0.x/samples/helloworld)
 * [Color Picker](https://github.com/alexa/alexa-skills-kit-sdk-for-java/tree/2.0.x/samples/colorpicker)
 
+**Tutorials**
+* [States Quiz](https://github.com/alexa/skill-sample-java-quiz-game)
+
 **Technical Documentation**
 * [Request Processing](https://github.com/alexa/alexa-skills-kit-sdk-for-java/wiki/Request-Processing)
 * [Skill Attributes](https://github.com/alexa/alexa-skills-kit-sdk-for-java/wiki/Skill-Attributes)
