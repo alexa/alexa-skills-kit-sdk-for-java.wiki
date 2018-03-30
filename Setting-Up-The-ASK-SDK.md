@@ -82,4 +82,4 @@ Select one or more of the following modules to include in your project by adding
 
 ## Next Steps
 
-Now that you've added the SDK to your project, you're ready to begin developing a skill. Proceed to the next section, Developing Your First Skill, for instructions on getting started with a basic skill.
+Now that you've added the SDK to your project, you're ready to begin developing a skill. Proceed to the next section, [Developing Your First Skill](https://github.com/alexa/alexa-skills-kit-sdk-for-java/wiki/Developing-Your-First-Skill), for instructions on getting started with a basic skill.
