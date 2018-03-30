@@ -22,7 +22,7 @@ From your Maven project's `pom.xml` add the following dependency to pull in the 
 <dependency>
   <groupId>com.amazon.alexa</groupId>
   <artifactId>ask-sdk</artifactId>
-  <version>2.0.0</version>
+  <version>2.0.1</version>
 </dependency>
 ```
 
@@ -36,7 +36,7 @@ Select one or more of the following modules to include in your project by adding
 <dependency>
   <groupId>com.amazon.alexa</groupId>
   <artifactId>ask-sdk-core</artifactId>
-  <version>2.0.0</version>
+  <version>2.0.1</version>
 </dependency>
 ```
 
@@ -46,7 +46,7 @@ Select one or more of the following modules to include in your project by adding
 <dependency>
   <groupId>com.amazon.alexa</groupId>
   <artifactId>ask-sdk-lambda-support</artifactId>
-  <version>2.0.0</version>
+  <version>2.0.1</version>
 </dependency>
 ```
 
@@ -56,7 +56,7 @@ Select one or more of the following modules to include in your project by adding
 <dependency>
   <groupId>com.amazon.alexa</groupId>
   <artifactId>ask-sdk-servlet-support</artifactId>
-  <version>2.0.0</version>
+  <version>2.0.1</version>
 </dependency>
 ```
 
@@ -66,7 +66,7 @@ Select one or more of the following modules to include in your project by adding
 <dependency>
   <groupId>com.amazon.alexa</groupId>
   <artifactId>ask-sdk-dynamodb-persistence-adapter</artifactId>
-  <version>2.0.0</version>
+  <version>2.0.1</version>
 </dependency>
 ```
 
@@ -76,7 +76,7 @@ Select one or more of the following modules to include in your project by adding
 <dependency>
   <groupId>com.amazon.alexa</groupId>
   <artifactId>ask-sdk-apache-client</artifactId>
-  <version>2.0.0</version>
+  <version>2.0.1</version>
 </dependency>
 ```
 
