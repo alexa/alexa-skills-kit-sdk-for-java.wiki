@@ -216,9 +216,21 @@ With our skill code complete, we are ready to build our skill project. To prepar
 This command produces a `<my_project_name>.<my_project_version>-jar-with-dependencies.jar` file in the `target` directory.
 
 ## Uploading your skill to AWS Lambda
-Refer to [Hosting a Custom Skill as an AWS Lambda Function](https://developer.amazon.com/docs/custom-skills/host-a-custom-skill-as-an-aws-lambda-function.html) reference for a walkthrough on creating a AWS Lambda function with the correct role for your skill. When creating the function, select the “Author from scratch” option, and select the Java 8 runtime. 
- 
-Once you've created your AWS Lambda function and configured “Alexa Skills Kit” as a trigger, upload the JAR file produced in the previous step and set the handler to the fully qualified class name of your handler function. Finally, copy the ARN for your AWS Lambda function because you’ll need it when configuring your skill in the Amazon Developer console.
+1. If you do not already have an account on AWS, go to [Amazon Web Services](http://aws.amazon.com/) and create an account.
+2. Log in to the [AWS Management Console](http://aws.amazon.com/) and navigate to AWS Lambda.
+3. Click the region drop-down in the upper-right corner of the console and select one of the regions supported for Alexa skills: Asia Pacific (Tokyo), EU (Ireland), US East (N. Virginia), or US West (Oregon).
+4. If you have no Lambda functions yet, click Get Started Now. Otherwise, click Create function.
+5. Make sure to confirm that "Author from scratch" option is selected.
+6. Enter a Name for the function.
+7. Select the Role for the function. This defines the AWS resources the function can access.
+    * To use an existing role, select the role under Existing role.
+    * To create a new role, see [Defining a new Role for the Function](https://developer.amazon.com/docs/custom-skills/host-a-custom-skill-as-an-aws-lambda-function.html#define-new-role)
+8. Select the language you want to use for the Runtime which is Java 8 in our case.
+9. Click “Create function”.
+10. Configure the Alexa Skills Kit trigger for the function as [described here](https://developer.amazon.com/docs/custom-skills/host-a-custom-skill-as-an-aws-lambda-function.html#configuring-the-alexa-skills-kit-trigger). Make sure you have completed [adding an alexa Skills Kit Trigger](https://developer.amazon.com/docs/custom-skills/host-a-custom-skill-as-an-aws-lambda-function.html#add-ask-trigger).
+11. Upload the JAR file produced in the previous step under Function code.
+12. Fill in the Handler information with fully qualified class name of your stream handler class.
+13. Finally, copy the ARN of your AWS Lambda function because you will need it when configuring your skill in the Amazon Developer console. You can find this on the top right corner.
 
 ## Configuring and testing your skill
 Now that the skill code has been uploaded to AWS Lambda we're ready to configure the skill with Alexa. First, navigate to the [Alexa Skills Kit Developer Console](https://developer.amazon.com/alexa/console/ask). Click the “Create Skill” button in the upper right. Enter “HelloWorld” as your skill name. On the next page,  select “Custom” and click “Create skill”.
