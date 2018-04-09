@@ -193,7 +193,7 @@ package com.amazon.ask.helloworld;
   
       private static Skill getSkill() {
           return Skills.standard()
-                  .addHandlers(new CancelandStopIntentHandler(), new HelloWorldIntentHandler(), new HelpIntentHandler(), new LaunchRequestHandler(), new SessionEndedRequest())
+                  .addRequestHandlers(new CancelandStopIntentHandler(), new HelloWorldIntentHandler(), new HelpIntentHandler(), new LaunchRequestHandler(), new SessionEndedRequest())
                   .build();
       }
   
