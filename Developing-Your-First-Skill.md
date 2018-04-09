@@ -204,7 +204,7 @@ package com.amazon.ask.helloworld;
   }
 ```
 
-The `getSkill` method creates an SDK instance using the `Skills.standard` builder. We create instances of our request handlers and register them with our skill with the `addHandlers` builder method. The HelloWorldStreamHandler constructor passes the constructed Skill instance to the constructor for the superclass SkillStreamHandler.
+The `getSkill` method creates an SDK instance using the `Skills.standard` builder. We create instances of our request handlers and register them with our skill with the `addRequestHandlers` builder method. The HelloWorldStreamHandler constructor passes the constructed Skill instance to the constructor for the superclass SkillStreamHandler.
  
 The fully qualified class name of your stream handler class consists of the package and class name and is required when configuring your AWS Lambda function. In this example, the fully qualified class name is `com.amazon.ask.helloworld.HelloWorldStreamHandler`.
 
