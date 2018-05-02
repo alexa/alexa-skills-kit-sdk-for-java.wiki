@@ -181,6 +181,7 @@ The stream handler is the entry point for your AWS Lambda function. The followin
 package com.amazon.ask.helloworld;
 
  import com.amazon.ask.Skill;
+ import com.amazon.ask.Skills;
  import com.amazon.ask.SkillStreamHandler;
 
  import com.amazon.ask.helloworld.handlers.CancelandStopIntentHandler;
