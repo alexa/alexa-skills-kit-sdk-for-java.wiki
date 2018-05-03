@@ -15,3 +15,4 @@
 * [Skill Attributes](https://github.com/alexa/alexa-skills-kit-sdk-for-java/wiki/Skill-Attributes)
 * [Alexa Service Clients](https://github.com/alexa/alexa-skills-kit-sdk-for-java/wiki/Alexa-Service-Clients)
 * [Response Building](https://github.com/alexa/alexa-skills-kit-sdk-for-java/wiki/Response-Building)
+* [Managing In-Skill Purchases](https://github.com/alexa/alexa-skills-kit-sdk-for-java/wiki/Managing-in-skill-purchase)
