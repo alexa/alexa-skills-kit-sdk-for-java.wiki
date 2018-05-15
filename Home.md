@@ -36,5 +36,8 @@ Walks you through step-by-step instructions for building the Hello World sample.
 ### [Managing In-Skill Purchases](https://github.com/alexa/alexa-skills-kit-sdk-for-java/wiki/Managing-in-skill-purchase)
 Covers how you can manage in-skill products and the purchase experience in your skills.
 
+### [Javadoc Reference](http://ask-sdk-java-javadocs.s3-website-us-west-2.amazonaws.com)
+Javadoc references from the latest version of the SDK.
+
 ## Got Feedback?
 Request and vote for Alexa features [here](https://alexa.uservoice.com/forums/906892-alexa-skills-developer-voice-and-vote)!
