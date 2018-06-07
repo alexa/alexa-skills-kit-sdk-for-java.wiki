@@ -16,6 +16,7 @@ The SDK includes helper methods for constructing responses. A `Response` may con
 * `addAudioPlayerStopDirective()`
 * `addAudioPlayerClearQueueDirective(ClearBehavior clearBehavior)`
 * `addDirective(Directive directive)`
+* `withCanFulfillIntent(CanFulfillIntent canFulfillIntent)` (only available in the [public beta SDK](https://github.com/alexa/alexa-skills-kit-sdk-for-java/tree/2.x_public-beta))
 
 Once you add the desired response elements, you can generate a `Response` by calling the `build()` method.
  
