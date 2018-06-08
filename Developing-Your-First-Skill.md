@@ -87,7 +87,7 @@ package com.amazon.ask.helloworld.handlers;
  import com.amazon.ask.dispatcher.request.handler.HandlerInput;
  import com.amazon.ask.dispatcher.request.handler.RequestHandler;
  import com.amazon.ask.model.Response;
- import com.amazon.ask.request.Predicates.intentName;
+ import static com.amazon.ask.request.Predicates.intentName;
 
  import java.util.Optional;
 
@@ -121,7 +121,7 @@ package com.amazon.ask.helloworld.handlers;
  import com.amazon.ask.dispatcher.request.handler.HandlerInput;
  import com.amazon.ask.dispatcher.request.handler.RequestHandler;
  import com.amazon.ask.model.Response;
- import com.amazon.ask.request.Predicates.intentName;
+ import static com.amazon.ask.request.Predicates.intentName;
 
  import java.util.Optional;
 
@@ -154,10 +154,9 @@ package com.amazon.ask.helloworld.handlers;
  import com.amazon.ask.dispatcher.request.handler.RequestHandler;
  import com.amazon.ask.model.Response;
  import com.amazon.ask.model.SessionEndedRequest;
+ import static com.amazon.ask.request.Predicates.requestType;
 
  import java.util.Optional;
-
- import com.amazon.ask.request.Predicates.requestType;
 
  public class SessionEndedRequestHandler implements RequestHandler {
 
@@ -194,7 +193,7 @@ package com.amazon.ask.helloworld;
   
       private static Skill getSkill() {
           return Skills.standard()
-                  .addRequestHandlers(new CancelandStopIntentHandler(), new HelloWorldIntentHandler(), new HelpIntentHandler(), new LaunchRequestHandler(), new SessionEndedRequest())
+                  .addRequestHandlers(new CancelandStopIntentHandler(), new HelloWorldIntentHandler(), new HelpIntentHandler(), new LaunchRequestHandler(), new SessionEndedRequestHandler())
                   .build();
       }
   
