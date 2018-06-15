@@ -42,7 +42,7 @@ package com.amazon.ask.helloworld.handlers;
  }
 ```
 
-The `canHandle` method returns true if the incoming request is a LaunchRequest. The `handle` method generates and returns a basic greeting response.
+The `canHandle` method returns true if the incoming request is a LaunchRequest. The `handle` method generates and returns a basic greeting response with response objects such as Speech, Card, and Reprompt which you can find more information [here](https://developer.amazon.com/docs/custom-skills/request-and-response-json-reference.html#response-object).
 
 ### HelloWorldIntent handler
 The following code example shows how to configure a handler to be invoked when the skill receives the `HelloWorldIntent`.
