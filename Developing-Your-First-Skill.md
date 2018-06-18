@@ -211,7 +211,7 @@ The fully qualified class name of your stream handler class consists of the pack
 ## Building the skill
 With our skill code complete, we are ready to build our skill project. To prepare the skill for upload to AWS Lambda, we'll need to produce a JAR file that contains the skill plus all necessary dependencies. To do so, open a terminal and navigate to your Maven project's top level directory that contains pom.xml, and run the following command:
  
-`mvn assembly:assembly -DdescriptorId=jar-with-dependencies package`
+`mvn org.apache.maven.plugins:maven-assembly-plugin:2.6:assembly -DdescriptorId=jar-with-dependencies package`
  
 This command produces a `<my_project_name>.<my_project_version>-jar-with-dependencies.jar` file in the `target` directory.
 
