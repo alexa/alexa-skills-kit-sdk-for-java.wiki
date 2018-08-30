@@ -1,1 +1,1 @@
-The documentation has moved to [this location](https://alexa-skills-kit-sdk-for-java.readthedocs.io/).
+# The documentation has moved to [this location](https://alexa-skills-kit-sdk-for-java.readthedocs.io/).
